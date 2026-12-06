@@ -19,8 +19,8 @@ An Android app for saving geotagged moments: each waypoint stores the current lo
 
 Requires Android Studio and an Android device or emulator (API 24 or later).
 
-1. Create a Firebase project with Authentication (email/password), Firestore and Storage enabled, and place its `google-services.json` in `app/`.
-2. Set your Google Maps API key in the `com.google.android.geo.API_KEY` entry of `app/src/main/AndroidManifest.xml`.
+1. Create a Firebase project with Authentication (email/password), Firestore and Storage enabled, and place its `google-services.json` in `app/` (gitignored).
+2. Add your Google Maps API key to `local.properties` (gitignored) in the project root as `MAPS_API_KEY=...`; the build injects it into the manifest.
 3. Build and install:
 
 ```bash
